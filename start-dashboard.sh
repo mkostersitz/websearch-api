@@ -54,7 +54,7 @@ fi
 echo "🎨 Starting development server..."
 echo ""
 echo "Dashboard will be available at: http://localhost:3000"
-echo "Admin API Key: GA_Incg4zEhpK-65G6PwL499t2kXvH2Cs-hWf6udtZU"
+echo "Admin API Key: ${ADMIN_API_KEY:-not set - export ADMIN_API_KEY (see ADMIN_API_KEY.md)}"
 echo ""
 echo "Press Ctrl+C to stop"
 echo ""

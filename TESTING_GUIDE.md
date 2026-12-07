@@ -160,7 +160,7 @@ Open in browser: **http://localhost:3000**
 ### Test with curl
 ```bash
 # Set admin API key
-export ADMIN_KEY="GA_Incg4zEhpK-65G6PwL499t2kXvH2Cs-hWf6udtZU"
+export ADMIN_KEY="<your-admin-api-key>"
 
 # Get all users
 curl -H "X-API-Key: $ADMIN_KEY" \
@@ -193,7 +193,7 @@ curl -H "X-API-Key: $ADMIN_KEY" \
 curl http://localhost:8000/api/v1/health
 
 # Check if users exist
-curl -H "X-API-Key: GA_Incg4zEhpK-65G6PwL499t2kXvH2Cs-hWf6udtZU" \
+curl -H "X-API-Key: <your-admin-api-key>" \
   http://localhost:8000/api/v1/admin/users
 
 # Reseed database
@@ -203,7 +203,7 @@ poetry run python /tmp/seed_users2.py
 
 ### 403 Forbidden errors
 - Check that you're using the correct admin API key
-- Admin key: `GA_Incg4zEhpK-65G6PwL499t2kXvH2Cs-hWf6udtZU`
+- Admin key: `<your-admin-api-key>`
 
 ### Dev server not reflecting changes
 ```bash

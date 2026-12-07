@@ -41,7 +41,7 @@ poetry run uvicorn src.main:app --host 0.0.0.0 --port 8000
 
 ### Admin API Key
 ```
-GA_Incg4zEhpK-65G6PwL499t2kXvH2Cs-hWf6udtZU
+<your-admin-api-key>
 ```
 
 ### Test It
@@ -50,11 +50,11 @@ GA_Incg4zEhpK-65G6PwL499t2kXvH2Cs-hWf6udtZU
 curl http://localhost:8000/api/v1/health
 
 # List clients (authenticated)
-curl -H "X-API-Key: GA_Incg4zEhpK-65G6PwL499t2kXvH2Cs-hWf6udtZU" \
+curl -H "X-API-Key: <your-admin-api-key>" \
   http://localhost:8000/api/v1/clients
 
 # Check search providers
-curl -H "X-API-Key: GA_Incg4zEhpK-65G6PwL499t2kXvH2Cs-hWf6udtZU" \
+curl -H "X-API-Key: <your-admin-api-key>" \
   http://localhost:8000/api/v1/search/providers
 ```
 

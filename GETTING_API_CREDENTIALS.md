@@ -157,7 +157,7 @@ poetry run uvicorn src.main:app --reload
 ### 6.1 Test with curl
 ```bash
 curl -X POST http://localhost:8000/api/v1/search \
-  -H "X-API-Key: GA_Incg4zEhpK-65G6PwL499t2kXvH2Cs-hWf6udtZU" \
+  -H "X-API-Key: <your-admin-api-key>" \
   -H "Content-Type: application/json" \
   -d '{
     "query": "artificial intelligence",
@@ -273,7 +273,7 @@ poetry run uvicorn src.main:app --reload
 ### Test Command
 ```bash
 curl -X POST http://localhost:8000/api/v1/search \
-  -H "X-API-Key: GA_Incg4zEhpK-65G6PwL499t2kXvH2Cs-hWf6udtZU" \
+  -H "X-API-Key: <your-admin-api-key>" \
   -H "Content-Type: application/json" \
   -d '{"query": "test", "max_results": 3}' | jq .
 ```

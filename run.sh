@@ -11,7 +11,8 @@ BLUE='\033[0;34m'
 CYAN='\033[0;36m'
 NC='\033[0m'
 
-ADMIN_API_KEY="GA_Incg4zEhpK-65G6PwL499t2kXvH2Cs-hWf6udtZU"
+# Admin API key: export ADMIN_API_KEY before running (see ADMIN_API_KEY.md)
+ADMIN_API_KEY="${ADMIN_API_KEY:-}"
 
 # Detect deployment mode (local or k8s)
 DEPLOY_MODE="${DEPLOY_MODE:-local}"

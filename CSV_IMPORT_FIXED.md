@@ -124,7 +124,7 @@ async importUsersCSV(file: File): Promise<any> {
 ### Backend Test ✅
 ```bash
 curl -X POST "http://localhost:8000/api/v1/admin/users/import-csv" \
-  -H "X-API-Key: GA_Incg4zEhpK-65G6PwL499t2kXvH2Cs-hWf6udtZU" \
+  -H "X-API-Key: <your-admin-api-key>" \
   -F "file=@sample_users.csv"
 
 # Result:

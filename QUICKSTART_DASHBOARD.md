@@ -33,7 +33,7 @@ npm run dev
 When prompted for API key, enter:
 
 ```
-GA_Incg4zEhpK-65G6PwL499t2kXvH2Cs-hWf6udtZU
+<your-admin-api-key>
 ```
 
 ## 📊 What You Get

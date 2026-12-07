@@ -52,7 +52,7 @@ The `@wraps(func)` decorator:
 ### Direct API test
 ```bash
 curl -X POST http://localhost:8000/api/v1/search \
-  -H "X-API-Key: GA_Incg4zEhpK-65G6PwL499t2kXvH2Cs-hWf6udtZU" \
+  -H "X-API-Key: <your-admin-api-key>" \
   -H "Content-Type: application/json" \
   -d '{"query": "OpenTelemetry", "max_results": 5}'
 
