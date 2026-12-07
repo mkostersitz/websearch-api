@@ -1,12 +1,13 @@
 """Comprehensive integration tests for WebSearch API."""
 
 import asyncio
+import os
 import httpx
 import pytest
 from datetime import datetime
 
 BASE_URL = "http://localhost:8000"
-API_KEY = "GA_Incg4zEhpK-65G6PwL499t2kXvH2Cs-hWf6udtZU"
+API_KEY = os.environ.get("ADMIN_API_KEY", "")  # see ADMIN_API_KEY.md
 
 @pytest.mark.asyncio
 async def test_health_endpoints():

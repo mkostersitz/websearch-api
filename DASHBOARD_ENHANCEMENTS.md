@@ -199,7 +199,7 @@ interface SystemSettings
 ## Access Information
 
 **Dashboard**: http://localhost:3000/settings  
-**Admin API Key**: GA_Incg4zEhpK-65G6PwL499t2kXvH2Cs-hWf6udtZU
+**Admin API Key**: <your-admin-api-key>
 
 **API Endpoints**:
 - GET http://localhost:8000/api/v1/admin/settings

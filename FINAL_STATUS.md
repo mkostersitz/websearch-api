@@ -42,7 +42,7 @@ The Enterprise Web Search API with Admin Dashboard is now **COMPLETE and OPERATI
 
 ### Credentials
 
-- **Admin API Key**: `GA_Incg4zEhpK-65G6PwL499t2kXvH2Cs-hWf6udtZU`
+- **Admin API Key**: `<your-admin-api-key>`
 - **Grafana**: admin / admin
 - **Jaeger**: No authentication required
 

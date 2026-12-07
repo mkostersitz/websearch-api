@@ -87,7 +87,7 @@ export interface Client {
 ### Verify Each Endpoint
 
 ```bash
-API_KEY="GA_Incg4zEhpK-65G6PwL499t2kXvH2Cs-hWf6udtZU"
+API_KEY="<your-admin-api-key>"
 
 # Test clients endpoint
 curl -H "X-API-Key: $API_KEY" http://localhost:8000/api/v1/clients

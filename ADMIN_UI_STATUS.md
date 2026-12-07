@@ -22,7 +22,7 @@ npm run dev
 Dashboard: http://localhost:3000
 
 ### 3. Login
-Admin API Key: `GA_Incg4zEhpK-65G6PwL499t2kXvH2Cs-hWf6udtZU`
+Admin API Key: `<your-admin-api-key>`
 
 ## Architecture
 

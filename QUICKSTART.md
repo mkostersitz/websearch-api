@@ -66,7 +66,7 @@ npm run dev
 🔑 CREDENTIALS
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-Admin API Key:  GA_Incg4zEhpK-65G6PwL499t2kXvH2Cs-hWf6udtZU
+Admin API Key:  <your-admin-api-key>
 Grafana:        admin / admin
 Jaeger:         No authentication
 
@@ -116,7 +116,7 @@ Observability:
 
 # Create a client via API
 curl -X POST http://localhost:8000/api/v1/admin/clients \
-  -H "X-API-Key: GA_Incg4zEhpK-65G6PwL499t2kXvH2Cs-hWf6udtZU" \
+  -H "X-API-Key: <your-admin-api-key>" \
   -H "Content-Type: application/json" \
   -d '{
     "name": "Test Client",
