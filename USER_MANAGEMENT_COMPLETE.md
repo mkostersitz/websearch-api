@@ -80,15 +80,15 @@ Successfully implemented comprehensive user and group management functionality w
 ### Backend Testing
 ```bash
 # ✅ GET users - Returns all 5 users
-curl -H "X-API-Key: GA_Incg4zEhpK-65G6PwL499t2kXvH2Cs-hWf6udtZU" \
+curl -H "X-API-Key: <your-admin-api-key>" \
   http://localhost:8000/api/v1/admin/users
 
 # ✅ GET groups - Returns 9 aggregated groups
-curl -H "X-API-Key: GA_Incg4zEhpK-65G6PwL499t2kXvH2Cs-hWf6udtZU" \
+curl -H "X-API-Key: <your-admin-api-key>" \
   http://localhost:8000/api/v1/admin/groups
 
 # ✅ PUT user - Successfully updated user-001
-curl -X PUT -H "X-API-Key: GA_Incg4zEhpK-65G6PwL499t2kXvH2Cs-hWf6udtZU" \
+curl -X PUT -H "X-API-Key: <your-admin-api-key>" \
   -H "Content-Type: application/json" \
   -d '{"name": "John Doe Updated", "title": "Senior Software Engineer", "quota_per_day": 1500}' \
   http://localhost:8000/api/v1/admin/users/user-001
@@ -249,7 +249,7 @@ poetry run python /tmp/seed_users2.py
 mongo websearch_api --eval "db.users.count()"
 
 # Test API endpoints
-curl -H "X-API-Key: GA_Incg4zEhpK-65G6PwL499t2kXvH2Cs-hWf6udtZU" \
+curl -H "X-API-Key: <your-admin-api-key>" \
   http://localhost:8000/api/v1/admin/users
 ```
 

@@ -138,7 +138,7 @@ npm run dev
 
 Then open http://localhost:3000 and enter the admin API key:
 ```
-GA_Incg4zEhpK-65G6PwL499t2kXvH2Cs-hWf6udtZU
+<your-admin-api-key>
 ```
 
 ## 📈 Statistics

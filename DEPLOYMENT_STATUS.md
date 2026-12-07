@@ -90,7 +90,7 @@ The WebSearch API for AI Agents is **production-ready** and deployed locally. Al
 curl -H "X-API-Key: YOUR_API_KEY" http://localhost:8000/api/v1/clients
 ```
 
-**Admin API Key:** `GA_Incg4zEhpK-65G6PwL499t2kXvH2Cs-hWf6udtZU`
+**Admin API Key:** `<your-admin-api-key>`
 
 ### 2. OAuth 2.0 (Okta) ✅
 ```bash

@@ -445,3 +445,7 @@ Contributions welcome! Please read contributing guidelines first.
 
 For issues and questions, please open a GitHub issue.
 
+
+## Admin API key
+
+Scripts, tests and docs need an admin API key supplied via `ADMIN_API_KEY`. See [ADMIN_API_KEY.md](ADMIN_API_KEY.md).

@@ -211,11 +211,11 @@ Update system settings.
 ```bash
 # Get current settings
 curl -X GET "http://localhost:8000/api/v1/admin/settings" \
-  -H "X-API-Key: GA_Incg4zEhpK-65G6PwL499t2kXvH2Cs-hWf6udtZU"
+  -H "X-API-Key: <your-admin-api-key>"
 
 # Update settings
 curl -X PUT "http://localhost:8000/api/v1/admin/settings" \
-  -H "X-API-Key: GA_Incg4zEhpK-65G6PwL499t2kXvH2Cs-hWf6udtZU" \
+  -H "X-API-Key: <your-admin-api-key>" \
   -H "Content-Type: application/json" \
   -d @settings.json
 ```

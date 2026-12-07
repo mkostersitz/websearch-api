@@ -212,22 +212,22 @@ class SystemSettings(BaseModel):
 ```bash
 # Test default view (all logs)
 curl -X GET "http://localhost:8000/api/v1/admin/audit-logs?limit=100" \
-  -H "X-API-Key: GA_Incg4zEhpK-65G6PwL499t2kXvH2Cs-hWf6udtZU"
+  -H "X-API-Key: <your-admin-api-key>"
 
 # Test filtered view
 curl -X GET "http://localhost:8000/api/v1/admin/audit-logs?client_id=client-admin-001" \
-  -H "X-API-Key: GA_Incg4zEhpK-65G6PwL499t2kXvH2Cs-hWf6udtZU"
+  -H "X-API-Key: <your-admin-api-key>"
 ```
 
 ### User Sync Settings
 ```bash
 # Get settings (includes user_sync)
 curl -X GET "http://localhost:8000/api/v1/admin/settings" \
-  -H "X-API-Key: GA_Incg4zEhpK-65G6PwL499t2kXvH2Cs-hWf6udtZU"
+  -H "X-API-Key: <your-admin-api-key>"
 
 # Update with user_sync configuration
 curl -X PUT "http://localhost:8000/api/v1/admin/settings" \
-  -H "X-API-Key: GA_Incg4zEhpK-65G6PwL499t2kXvH2Cs-hWf6udtZU" \
+  -H "X-API-Key: <your-admin-api-key>" \
   -H "Content-Type: application/json" \
   -d @settings_with_sync.json
 ```
@@ -306,7 +306,7 @@ Potential additions:
 
 - **Dashboard Settings**: http://localhost:3000/settings
 - **Audit Logs**: http://localhost:3000/audit-logs
-- **Admin API Key**: `GA_Incg4zEhpK-65G6PwL499t2kXvH2Cs-hWf6udtZU`
+- **Admin API Key**: `<your-admin-api-key>`
 
 ## Status
 

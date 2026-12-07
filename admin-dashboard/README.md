@@ -37,7 +37,7 @@ Dashboard will be available at: http://localhost:3000
 
 When prompted, enter the admin API key:
 ```
-GA_Incg4zEhpK-65G6PwL499t2kXvH2Cs-hWf6udtZU
+<your-admin-api-key>
 ```
 
 The key will be stored in your browser's localStorage for future sessions.
